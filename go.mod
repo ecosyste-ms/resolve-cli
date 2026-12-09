@@ -1,6 +1,6 @@
 module github.com/ecosyste-ms/resolve-cli
 
-go 1.26
+go 1.27.5
 
 require (
 	github.com/git-pkgs/managers v0.9.0
